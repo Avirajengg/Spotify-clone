@@ -136,10 +136,6 @@ Potential improvements for future versions include:
 - User authentication, persistent playlists, and backend services are not implemented in the provided version.
 - Music availability depends on the MP3 files supplied locally.
 
-## 📄 License
-
-This project is intended for educational and portfolio purposes. Add a license file to specify the terms under which others may use, modify, or distribute your code.
-
 ---
 
 **Built with ❤️ using HTML, CSS, and JavaScript.**
