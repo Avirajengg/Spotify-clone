@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify - Web Player: Music for everyone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="utility.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container bg-black">
+        <div class="nav-bar p1">
+            <a class="logo" href="/logo"><img class="invert" src="files//logo.svg" alt="logo"></a>
+            <label for="check" class="invi-menu">
+                
+                <img class="invert" src="files//hamburger.svg" alt="">
+            </label>
+
+            
+            <button class="home" type="button">
+                <img class="invert" src="files//home.svg" alt="home">
+            </button>
+            <div class="search-place flex justify-content align-items">
+                <div class="search flex justify-content align-items" onclick="this.classList.toggle('clicked')">
+                    <form role="search" class="search-bar">
+                        <div class="searchbtn invert">
+                            <img class="search-1-btn" src="files//search.svg" alt="search">
+                        </div>
+                        <div class="searchinp">
+                            <input class="input-search" type="search" placeholder="What do you want to play? "
+                                role="combobox" spellcheck="false">
+                        </div>
+                        <div class="browse flex">
+                            <span class="space">|</span>
+                            <button type="button" class="browsebtn invert">
+                                <img src="files//browse.svg" alt="">
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <div class="signup">
+                <div class="left-corner-items">
+                    <button class="btn-premium btn" type="button">Premium</button>
+                    <button class="btn-support btn">Support</button>
+                    <button class="btn-download btn">Download</button>
+                </div>
+                <div class="separation"></div>
+                <div class="log-and-sign">
+                    <a class="install" href="/install"><img class="img" src="files//install.svg" alt="App">Install
+                        App</a>
+                    <button class="signin btn">Sign In</button>
+                    <button class="login">Log In</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="box">
+            <div class="left-box flex justify-content align-items ">
+                <div class="contain-left-box">
+                    <header class="library">
+                        <div class="lib_head flex justify-content align-items">
+                            <div class="lib-btn">
+                                <img class="invert svg" src="files//lib.svg" alt="lib_img">
+                                <h1 class="text">Your Library</h1>
+                            </div>
+                            <img class="inactive-svg" src="files//add.svg" alt="add">
+                            <img class="invert close" src="files//close.svg" alt="">
+                        </div>
+                    </header>
+                    <section class="lib-contain">
+                        <ul class="songplaylist">
+                        </ul>
+                    </section>
+                    <footer class="policy-foot ">
+                        <div class="policy-agreement-margin">
+                            <div class="policy-container">
+                                <a class="a1 t-dec m-2" href="/legal">
+                                    <span>Legal</span>
+                                </a>
+                                <a class="a2 t-dec m-2" href="/safety">
+                                    <span>Safety & privacy center</span>
+                                </a>
+                                <a class="a3 t-dec m-2" href="/privacy">
+                                    <span>Privacy Policy</span>
+                                </a>
+                                <a class="a4 t-dec m-2" href="/cookies">
+                                    <span>Cookies</span>
+                                </a>
+                                <a class="a5 t-dec m-2" href="/ads">
+                                    <span>About Ads</span>
+                                </a>
+                                <a class="a6 t-dec m-2" href="/accessibility">
+                                    <span>Accessibility</span>
+                                </a>
+                            </div>
+                            <a draggable="false" class="cookies" href="/cookie">
+                                <span>Cookies</span>
+                            </a>
+                        </div>
+                        <div class="language-btn">
+                            <button class="language"><img class="invert img2" src="files//lang.svg" height="16" width="16"
+                                    alt="globe">English</button>
+                        </div>
+                    </footer>
+                </div>
+            </div>
+            <div class="right-box m1 p1 block">
+                <div class="card-container ">
+                    <div class="card-head">
+                        <div class="card-head-inside">
+                            <h2 class="heading">
+                                <span class="heading2">
+                                    <a class="head-link" href="">Popular albums and singles</a>
+                                </span>
+                            </h2>
+                        </div>
+                    </div>
+                    <section class="container2 ">
+                        <div class="card1">
+                            <img class="img3" src="https://i.scdn.co/image/ab67616d00001e02f000fdbe92e9a1058034fd33"
+                                alt="song">
+                            <div class="play-btn">
+                                <button class="play">
+                                    <img src="files//play.svg" alt="play">
+                                </button>
+                            </div>
+                            <div class="song-tittle">
+                                <div class="song-tittle-inside">
+                                    <a class="song-link" href="">Sanam Teri Kasam</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card1">
+                            <img class="img3" src="https://i.scdn.co/image/ab67616d00001e02f000fdbe92e9a1058034fd33"
+                                alt="song">
+                            <div class="play-btn">
+                                <button class="play">
+                                    <img src="files//play.svg" alt="play">
+                                </button>
+                            </div>
+                            <div class="song-tittle">
+                                <div class="song-tittle-inside">
+                                    <a class="song-link" href="">Sanam Teri Kasam</a>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+                <div class="playbar">
+                    <div class="aboveBar">
+                        <div class="songInfo"></div>
+                        <div class="playbuttons">
+                            <img id="prevbtn" class="invert" src="files//previous.svg" alt="">
+                            <img id="playbtn" class="invert" src="files//play-2.svg" alt="">
+                            <img id="nextbtn" class="invert" src="files//next.svg" alt="">
+                        </div>
+                        <div class="songDuration"></div>
+                    </div>
+                    <div>
+                        <input class="seekbar" type="range" value="0">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
